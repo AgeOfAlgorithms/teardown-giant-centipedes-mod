@@ -37,7 +37,7 @@ All the ideas in this mod and its four kinds come from **plasticroyal**, who bui
 Shoot them (the head hurts most), blow them up, hit them with a sledge or any melee weapon, or **run them over** with a car. Nests break under bullets, blasts and cars. Fire sets the Acidica and Seismica alight; Ignitus and Machina don't burn.
 
 ## Spawning
-The host places them from the spawn menu (Creatures > Silkmaw (Acidica), (Ignitus), (Clockwork Machina), (Seismica)). The marker stays where you put it down and the centipede comes out 7 seconds later, with a countdown over the marker. None appear on their own.
+The host places them from the spawn menu (Creatures > Silkmaw (Acidica), (Ignitus), (Clockwork Machina), (Seismica)). The marker stays where you put it down and the centipede comes out 7 seconds later, with a countdown over the marker. None appear on their own. If the marker just lies there with no countdown, the mod is not enabled: turn it on under **Global mods** (in multiplayer the host does) and start the map again.
 
 ## With Living Humans
 If the [Living Humans](https://steamcommunity.com/sharedfiles/filedetails/?id=3823255433) mod is on, the centipedes hunt its people too: they are dragged off and cocooned, and the juveniles feed on them. A friendly Machina counts as one of the humans.

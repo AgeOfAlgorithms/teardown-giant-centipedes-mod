@@ -5107,7 +5107,7 @@ function wormSpawnMenu()
 				local _, mask = GetShapeCollisionFilter(sh)
 				if (mask or 0) ~= 0 then preview = false end
 			end
-			if not preview then m.t0 = t end
+			if not preview then m.t0 = t; SetTag(b, "account") end   -- (prefab/spawner.lua then keeps quiet)
 		end
 		local pos = GetBodyTransform(b).pos
 		local left = SPAWN_MARK_T - (t - (m.t0 or t))
